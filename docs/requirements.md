@@ -90,6 +90,8 @@ The thresholds below are initial project targets to confirm with the supervisor.
 | NFR-06 | Should | Search performance | In a documented test environment with 1,000 specialist profiles and 10 concurrent users, the 95th percentile search response time should be at most 2 seconds across at least 100 measured requests after warm-up. Record hardware, dataset and method with results. |
 | NFR-07 | Must | Basic accessibility | Primary flows can be completed using a keyboard. Inputs have labels, focus is visible, and validation messages identify the field and problem without relying only on colour. |
 | NFR-08 | Must | Browser support | The main flows are checked in Chrome and Safari versions available at evaluation time. Record exact versions and any failures. |
+| NFR-09 | Must | Sign-in limit | The sixth failed attempt in one minute for the same email and IP address returns 429. Added in Assignment 2. |
+| NFR-10 | Must | Data location | Real personal data is stored only on a server in Kazakhstan. Until such a server is used, the system holds only fictional data. Added in Assignment 2. |
 
 ## Website Pages
 

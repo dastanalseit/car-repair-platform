@@ -1,0 +1,6 @@
+digraph { graph [fontname="Liberation Serif", fontsize=12, nodesep=0.25, ranksep=0.5]; node [fontname="Liberation Serif", fontsize=12, shape=box, style="filled", fillcolor="#FFFFFF", color="#808080", margin="0.1,0.08"]; edge [fontname="Liberation Serif", fontsize=11, color="#444444", arrowsize=0.7]; rankdir=LR; graph [ranksep=0.35];
+ subgraph cluster_d { label="User's device"; color="#808080"; spa [label="Web interface\n[React, TypeScript]\nplanned"]; }
+ subgraph cluster_s { label="One Linux server in Kazakhstan (planned for Week 7)"; color="#808080";
+  w [label="Web server\n[static files]\nplanned"]; d [label="Backend\n[Django, DRF]\nAPI and admin", fillcolor="#D9E2F3"]; db [label="Database\n[PostgreSQL 16]", shape=cylinder, fillcolor="#D9E2F3"]; }
+ spa -> w [label="HTTPS, JSON,\nsession cookie"]; w -> d [label="HTTP\nlocalhost"]; d -> db [label="SQL\nlocalhost"];
+}

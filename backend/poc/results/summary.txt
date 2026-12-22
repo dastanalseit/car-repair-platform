@@ -1,0 +1,14 @@
+PostgreSQL 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1), isolation level: read committed
+Python 3.13.18, Linux, 2 CPU cores
+
+experiment            variant      pause ms  trials  passed  failed  median ms
+1 double review       naive               0      20       0      20        1.5
+1 double review       naive              50      20       0      20       52.6
+1 double review       constraint          0      20      20       0        1.4
+1 double review       constraint         50      20      20       0       53.0
+1 double review       lock                0      20      20       0        2.0
+1 double review       lock               50      20      20       0       53.5
+2 accept and cancel   naive               0      20       0      20        2.1
+2 accept and cancel   naive              50      20       0      20       53.5
+2 accept and cancel   lock                0      20      20       0        1.4
+2 accept and cancel   lock               50      20      20       0       53.5

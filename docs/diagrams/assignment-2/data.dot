@@ -1,0 +1,14 @@
+digraph { graph [fontname="Liberation Serif"]; node [fontname="Liberation Serif", fontsize=12, shape=plain]; edge [fontname="Liberation Serif", fontsize=11, color="#444444", arrowhead=none];
+User [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4" color="#808080"><tr><td bgcolor="#D9E2F3"><b>User</b></td></tr><tr><td align="left" balign="left">id PK<br/>email UNIQUE<br/>password (hash)<br/>display_name, role</td></tr></table>>, pos="70,300"];
+SpecialistProfile [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4" color="#808080"><tr><td bgcolor="#D9E2F3"><b>SpecialistProfile</b></td></tr><tr><td align="left" balign="left">id PK<br/>user_id FK UNIQUE<br/>city_id FK<br/>public_name, description<br/>is_published</td></tr></table>>, pos="290,300"];
+SpecialistService [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4" color="#808080"><tr><td bgcolor="#D9E2F3"><b>SpecialistService</b></td></tr><tr><td align="left" balign="left">id PK<br/>specialist_id FK<br/>category_id FK, is_active<br/>UNIQUE (specialist, category)</td></tr></table>>, pos="520,300"];
+RequestStatusEvent [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4" color="#808080"><tr><td bgcolor="#D9E2F3"><b>RequestStatusEvent</b></td></tr><tr><td align="left" balign="left">id PK<br/>request_id FK, actor_id FK<br/>from_status, to_status<br/>reason, created_at</td></tr></table>>, pos="70,110"];
+ServiceRequest [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4" color="#808080"><tr><td bgcolor="#D9E2F3"><b>ServiceRequest</b></td></tr><tr><td align="left" balign="left">id PK<br/>customer_id FK<br/>specialist_service_id FK<br/>vehicle, problem, phone<br/>status, confirmed_at<br/>CHECK (completed only if confirmed)</td></tr></table>>, pos="305,110"];
+Review [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4" color="#808080"><tr><td bgcolor="#D9E2F3"><b>Review</b></td></tr><tr><td align="left" balign="left">id PK<br/>request_id FK UNIQUE<br/>score CHECK (1 to 5)<br/>comment, visibility</td></tr></table>>, pos="545,110"];
+User -> SpecialistProfile [taillabel="1", headlabel="0..1", labeldistance=1.7];
+SpecialistProfile -> SpecialistService [taillabel="1", headlabel="0..n", labeldistance=1.7];
+SpecialistService -> ServiceRequest [taillabel="1", headlabel="0..n", labeldistance=1.7];
+User -> ServiceRequest [taillabel="1", headlabel="0..n", labeldistance=1.7];
+ServiceRequest -> RequestStatusEvent [taillabel="1", headlabel="1..n", labeldistance=1.7];
+ServiceRequest -> Review [taillabel="1", headlabel="0..1", labeldistance=1.7];
+}

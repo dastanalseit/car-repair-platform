@@ -1,0 +1,10 @@
+# Local PostgreSQL only. Django runs on the host.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: car_repair
+      POSTGRES_USER: car_repair
+      POSTGRES_PASSWORD: car_repair
+    ports:
+      - "5432:5432"

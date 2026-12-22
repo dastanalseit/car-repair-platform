@@ -1,0 +1,6 @@
+digraph { graph [fontname="Liberation Serif", fontsize=12, nodesep=0.25, ranksep=0.5]; node [fontname="Liberation Serif", fontsize=12, shape=box, style="filled", fillcolor="#FFFFFF", color="#808080", margin="0.1,0.08"]; edge [fontname="Liberation Serif", fontsize=11, color="#444444", arrowsize=0.7]; graph [nodesep=0.5];
+ {rank=same; v; c; s; a}
+ v [label="Visitor\n[person]"]; c [label="Customer (driver)\n[person]"]; s [label="Repair specialist\n[person]"]; a [label="Administrator\n[person]"];
+ p [label="Car Repair Platform  [software system]\nRequests, customer confirmation, verified reviews and ratings.\nPrice and time are agreed by telephone, outside the system.", fillcolor="#D9E2F3", width=6];
+ v -> p [label=" searches,\n reads reviews"]; c -> p [label=" sends requests, confirms\n work, reviews, complains"]; s -> p [label=" manages profile,\n updates requests"]; a -> p [label=" decides\n complaints"];
+}
