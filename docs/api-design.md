@@ -129,7 +129,7 @@ ReviewRecord: id, request_id, customer_display_name, score, comment, visibility,
 
 Require completed status, confirmed_at, score as an integer 1–5 and nonblank comment. Derive the author and specialist from the request. Reject client-supplied author, visibility and verification flags. Accept negative comments and low scores.
 
-Lock and validate the request inside the insertion transaction. A unique non-null review.request_id enforces one review, including concurrent submissions and hidden reviews. Return 409 review_already_exists for a duplicate and 409 request_not_completed for an ineligible state. Recalculate the published aggregate; the client cannot set rating or count.
+Validate the request, then insert the review. A unique non-null review.request_id enforces one review, including concurrent submissions and hidden reviews. Return 409 review_already_exists for a duplicate and 409 request_not_completed for an ineligible state. Recalculate the published aggregate; the client cannot set rating or count.
 
 Example review:
 

@@ -82,11 +82,31 @@ Measure per task: unassisted successes / attempts, assisted completions, failure
 
 Proposed formative target: at least **80% unassisted completion per task**, rounded up to a whole participant count (5/6 or 7/8), and no observed critical misunderstanding in U-03/U-04. These are project decision thresholds, not published industry benchmarks. Failure triggers interface revision and a documented follow-up; even a passing small sample does not prove universal usability.
 
-## 6. Verification-label comparison
+## 6. Comparison with the baseline
 
-### Baseline and proposed variant
+### 6.1 Main comparison: 2GIS-style listing and platform page
 
-- **A — baseline:** specialist profile with a “Verified request” label and no explanatory text.
+- **Baseline:** a reference page in the style of an open directory: company cards with stars, a review count and review texts. It does not explain who may review.
+- **Platform page:** the same specialists, scores, counts and review texts. Every review is linked to a completed, customer-confirmed request, and the page explains what this means.
+
+Each participant sees both versions in a counterbalanced order with two matched scenarios. After each version they answer True, False or Not sure:
+
+| # | Statement | Baseline | Platform |
+|---|---|---|---|
+| 1 | Every review counted in this rating comes from a customer who confirmed that the job on the platform was completed. | False | True |
+| 2 | The platform checked that the repair was done correctly. | False | False |
+| 3 | This rating guarantees that every review is honest. | False | False |
+| 4 | A review with a low score still counts in this rating. | True | True |
+
+Target: at least 80% of participants (5 of 6 or 7 of 8) score 3 or 4 on the platform page, and nobody answers True to statement 2 there. Run this comparison before the driver tasks in Section 5. Report each paired difference (platform minus baseline) without a claim of statistical significance.
+
+The label comparison below is a second, exploratory comparison.
+
+### 6.2 Verification-label comparison
+
+### Variants
+
+- **A — label only:** specialist profile with a “Verified request” label and no explanatory text.
 - **B — proposed variant:** the same profile with the label and this explanation: “This review is linked to a completed service request confirmed by the customer. Confirmation does not guarantee repair quality or review honesty. Negative reviews are allowed.”
 
 Keep specialist information, review scores/counts, review wording, ordering, layout and all other controls identical within each matched scenario. Only the explanation changes. Run both variants in the same interface and on the same device for a participant. This comparison evaluates explanation comprehension; it does not isolate the effect of server enforcement or compare the platform with a commercial competitor.

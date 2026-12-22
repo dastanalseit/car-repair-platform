@@ -138,7 +138,7 @@ Allowed states are New, Accepted, Declined, Cancelled, In progress, Awaiting cus
 
 ## Verified reviews and ratings
 
-Review submission must check the authenticated customer against the request owner and require Completed status and confirmed_at. Perform eligibility checks and insertion in one transaction while locking the request. Handle a unique-constraint conflict as a duplicate submission.
+Review submission must check the authenticated customer against the request owner and require Completed status and confirmed_at. The insert relies on the unique constraint and does not lock the request ([ADR-01](adr/0001-simultaneous-writes.md)). Handle a unique-constraint conflict as a duplicate submission.
 
 A database unique constraint protects against duplicates; it does not prove ownership or completion. Those cross-table rules need explicit backend enforcement. A customer may give a low score after confirming completion.
 

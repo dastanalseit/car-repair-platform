@@ -1,0 +1,13 @@
+digraph { graph [fontname="Liberation Serif", fontsize=12, nodesep=0.25, ranksep=0.5]; node [fontname="Liberation Serif", fontsize=12, shape=box, style="filled", fillcolor="#FFFFFF", color="#808080", margin="0.1,0.08"]; edge [fontname="Liberation Serif", fontsize=11, color="#444444", arrowsize=0.7];
+ api [label="config: URL routes, session and CSRF checks", width=6];
+ {rank=same; acc; dir; req; rev; com}
+ acc [label="Identity\naccounts\nFR-01", fillcolor="#D9E2F3"];
+ dir [label="Directory\ndirectory\nFR-02 to FR-04", fillcolor="#D9E2F3"];
+ req [label="Requests\nservice_requests\nFR-05 to FR-08", fillcolor="#D9E2F3"];
+ rev [label="Reviews\nreviews\nFR-09, 10, 13", fillcolor="#D9E2F3"];
+ com [label="Complaints\nplanned\nFR-11, FR-12", style="filled,dashed"];
+ db [label="PostgreSQL: UNIQUE and CHECK constraints, row locks", width=6];
+ api -> acc; api -> dir; api -> req; api -> rev; api -> com [style=dashed];
+ rev -> req [label="owner,\nstatus", constraint=false]; req -> dir [label="service", constraint=false]; com -> rev [label="hide", style=dashed, constraint=false];
+ acc -> db; dir -> db; req -> db; rev -> db; com -> db [style=dashed];
+}

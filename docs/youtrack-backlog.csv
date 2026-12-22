@@ -1,0 +1,28 @@
+Summary,Description,Priority,Estimation (h),Depends on,State note
+"BL-01 Django, DRF and PostgreSQL project",Acceptance: Starts from the README on a clean computer,Critical,4,,Done
+"BL-02 React, TypeScript and Vite project with an API proxy",Acceptance: A page shows data from the API,Critical,3,BL-01,Week 5
+BL-03 Tests in CI,Acceptance: A failing test marks the pull request as failed,Critical,3,BL-01,"Added, first run after push"
+"BL-04 User model, roles, registration","Requirements: FR-01, NFR-02. Acceptance: T-01, T-02",Critical,5,BL-01,Done
+"BL-05 Sign-in, sign-out, CSRF, sign-in limit","Requirements: FR-01, NFR-02, NFR-09. Acceptance: T-03, T-04",Critical,4,BL-04,"Limit left, Week 6"
+BL-06 Registration and sign-in pages,"Requirements: FR-01, NFR-07. Acceptance: Both roles sign in through the browser",Critical,3,"BL-02, BL-05",Week 5
+"BL-07 Profiles, cities, services: models and API",Requirements: FR-02. Acceptance: T-05,Critical,6,BL-04,"Models done, editing in Week 6"
+BL-08 Search and rating order,"Requirements: FR-03, FR-04. Acceptance: T-06, T-07",Major,6,"BL-07, BL-17",Done
+BL-09 Catalogue and profile pages,"Requirements: FR-02 to FR-04, FR-13. Acceptance: A visitor finds a specialist by city and service",Major,5,"BL-02, BL-08","Weeks 5, 6"
+BL-10 Profile editing page,Requirements: FR-02. Acceptance: An edit is still there after reload,Major,3,"BL-06, BL-07",Week 6
+"BL-11 Creating requests, access rules","Requirements: FR-05, FR-06, NFR-05. Acceptance: T-08, T-09",Critical,6,"BL-05, BL-07",Done
+BL-12 Status changes with history,"Requirements: FR-07, NFR-04. Acceptance: T-10, T-11",Critical,8,BL-11,Done
+BL-13 Confirm and dispute,Requirements: FR-08. Acceptance: T-12,Critical,4,BL-12,Done
+BL-14 Customer and specialist dashboards,Requirements: FR-05 to FR-08. Acceptance: The request journey works in the browser,Critical,8,"BL-06, BL-13",Week 5
+BL-15 PoC: simultaneous writes,"Requirements: FR-09, NFR-04. Acceptance: Result recorded, pass or fail",Critical,4,BL-01,Done
+BL-16 Review API and eligibility,"Requirements: FR-09. Acceptance: T-13, T-14, T-15",Critical,4,"BL-13, BL-15",Done
+BL-17 Rating calculation,"Requirements: FR-10, FR-13. Acceptance: T-16",Critical,5,BL-16,Done
+"BL-18 Review form, label and explanation","Requirements: FR-09, FR-13. Acceptance: The BR-09 text is next to the rating",Major,7,"BL-14, BL-17","Weeks 5, 6"
+BL-19 Complaints and their status,Requirements: FR-11. Acceptance: T-17,Major,4,BL-16,Week 6
+BL-20 Moderation in Django Admin,"Requirements: FR-12, FR-13. Acceptance: T-18",Major,6,"BL-17, BL-19",Week 7
+"BL-21 Responsive layout, keyboard","Requirements: NFR-01, NFR-07, NFR-08. Acceptance: T-20, T-21",Major,5,"BL-09, BL-14, BL-18",Week 7
+BL-22 Privacy and safe output checks,"Requirements: NFR-03, NFR-05. Acceptance: T-19",Major,3,"BL-09, BL-18",Week 7
+BL-23 Deployment with HTTPS,"Requirements: NFR-02, NFR-10. Acceptance: T-23, T-24",Major,6,BL-14,Week 7
+BL-24 Full acceptance suite F-01 to F-11,"Requirements: S1, S3. Acceptance: Every case has a result and a commit",Normal,6,BL-20,"Weeks 8, 9"
+BL-25 Load test,Requirements: NFR-06. Acceptance: T-22 result recorded,Normal,3,BL-23,Week 8
+"BL-26 Baseline page, 6 to 8 driver sessions","Requirements: S6, S7. Acceptance: Anonymous results from at least 6 drivers",Normal,9,"BL-21, BL-23",Week 8
+BL-27 Course reports and documentation,Acceptance: Every report is submitted on time,Normal,8,,Ongoing
