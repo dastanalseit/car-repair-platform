@@ -7,4 +7,4 @@ services:
       POSTGRES_USER: car_repair
       POSTGRES_PASSWORD: car_repair
     ports:
-      - "5432:5432"
+      - "${POSTGRES_PORT:-5432}:5432"

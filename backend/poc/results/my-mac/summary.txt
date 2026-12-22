@@ -1,0 +1,14 @@
+PostgreSQL 14.17 (Homebrew), isolation level: read committed
+Python 3.13.1, Darwin, 8 CPU cores
+
+experiment            variant      pause ms  trials  passed  failed  median ms
+1 double review       naive               0      20       0      20        0.9
+1 double review       naive              50      20       0      20       56.2
+1 double review       constraint          0      20      20       0        1.0
+1 double review       constraint         50      20      20       0       56.5
+1 double review       lock                0      20      20       0        1.1
+1 double review       lock               50      20      20       0       57.5
+2 accept and cancel   naive               0      20       0      20        1.2
+2 accept and cancel   naive              50      20       0      20       57.8
+2 accept and cancel   lock                0      20      20       0        1.0
+2 accept and cancel   lock               50      20      20       0       57.9
